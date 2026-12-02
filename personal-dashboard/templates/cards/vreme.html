@@ -1,0 +1,55 @@
+        <!-- ============ VREME ============ -->
+        <article class="card card-weather">
+          <div class="card-header">
+            <h2>Vremea</h2>
+            <span class="muted small">Actualizat la 14:20</span>
+          </div>
+
+          <form class="search-form" action="/home" method="get">
+            <input
+              type="text"
+              name="oras"
+              placeholder="Caută oraș..."
+              value="București"
+            />
+            <button type="submit" class="btn">Caută</button>
+          </form>
+
+          <div class="weather-now">
+            <div class="weather-icon">⛅</div>
+            <div>
+              <div class="weather-temp">12°</div>
+              <div class="weather-desc">Parțial noros</div>
+              <div class="muted">București, România</div>
+            </div>
+          </div>
+
+          <ul class="weather-details">
+            <li><span class="muted">Vânt</span> 14 km/h</li>
+            <li><span class="muted">Umiditate</span> 68%</li>
+            <li><span class="muted">Min / Max</span> 6° / 14°</li>
+          </ul>
+
+          <ul class="forecast">
+            <li>
+              <span>Joi</span><span class="fc-icon">☀️</span
+              ><span>14° <span class="muted">5°</span></span>
+            </li>
+            <li>
+              <span>Vin</span><span class="fc-icon">🌤️</span
+              ><span>13° <span class="muted">6°</span></span>
+            </li>
+            <li>
+              <span>Sâm</span><span class="fc-icon">🌧️</span
+              ><span>9° <span class="muted">4°</span></span>
+            </li>
+            <li>
+              <span>Dum</span><span class="fc-icon">🌧️</span
+              ><span>8° <span class="muted">3°</span></span>
+            </li>
+            <li>
+              <span>Lun</span><span class="fc-icon">☁️</span
+              ><span>10° <span class="muted">2°</span></span>
+            </li>
+          </ul>
+        </article>

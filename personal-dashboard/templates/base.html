@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a href="/" class="logo">
+        <span class="logo-mark">◐</span>
+        <span>Dashboard</span>
+      </a>
+      <nav class="nav">
+        <a href="/home" class="active">Acasă</a>
+      </nav>
+      <div class="clock">{{ora}}</div>
+    </header>
+
+    <main class="container">
+      <section class="greeting">
+        <h1>{{ salut }}</h1>
+        <p>{{ data }}</p>
+      </section>
+
+      {% block content %}{% endblock %}
+    </main>
+  </body>
+</html>
